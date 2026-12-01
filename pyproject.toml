@@ -28,7 +28,7 @@ Issues = "https://github.com/darisisuresh/storage-log-ai-analyzer/issues"
 
 [project.optional-dependencies]
 ai = ["openai>=3.42.1,<4"]
-dev = ["ruff==0.17.3", "build==1.6.1"]
+dev = ["ruff==0.17.6", "build==1.6.1"]
 
 [project.scripts]
 storage-log-analyzer = "storage_log_analyzer.cli:main"
